@@ -1,0 +1,26 @@
+--!strict
+-- The generator's name; the mod's own texts name its forest types and
+-- sizes. Where those names start in lower case, ours name them as every
+-- other choice reads, from a capital letter.
+local texts: { [string]: { [string]: string } } = ...
+
+texts.ru["new-terrain.generator"] = "Новый рельеф"
+texts.ru["randommap.foreststype.0"] = "Смешанный"
+texts.ru["randommap.foreststype.1"] = "Тайга"
+texts.ru["randommap.foreststype.2"] = "Чёрный лес"
+texts.ru["randommap.foreststype.3"] = "Сельская местность"
+texts.ru["map.size.big"] = "Средний 1.5x"
+texts.ru["map.size.verylarge"] = "Очень большой 3x"
+texts.en["new-terrain.generator"] = "New Terrain"
+texts.cs["new-terrain.generator"] = "Nový terén"
+texts.pl["new-terrain.generator"] = "Nowy teren"
+texts.tu["new-terrain.generator"] = "Yeni Arazi"
+texts.uk["new-terrain.generator"] = "Новий рельєф"
+
+texts.uk["randommap.foreststype.1"] = "Тайга"
+texts.uk["randommap.foreststype.2"] = "Чорний ліс"
+texts.uk["randommap.foreststype.3"] = "Сільська місцевість"
+texts.uk["map.size.big"] = "Середній 1.5x"
+texts.uk["map.size.verylarge"] = "Дуже великий 3x"
+texts.pl["map.size.big"] = "Średni 1.5x"
+texts.tu["randommap.foreststype.3"] = "Kırsal bölge"
